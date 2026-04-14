@@ -1,0 +1,1 @@
+-- Initial migration placeholder, run prisma migrate for generated SQL in real deployment.

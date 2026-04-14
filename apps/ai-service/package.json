@@ -1,0 +1,10 @@
+{
+  "name": "@eaglespark/ai-service",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python3 src/main.py",
+    "build": "echo 'python service'",
+    "test": "python3 -m pytest"
+  }
+}
